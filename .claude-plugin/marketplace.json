@@ -1,0 +1,16 @@
+{
+  "name": "ctrl-ux",
+  "owner": { "name": "Ctrl + AI" },
+  "metadata": { "description": "ctrl-ux: end-to-end UI/UX design with phase gates, by Ctrl + AI" },
+  "plugins": [
+    {
+      "name": "ctrl-ux",
+      "source": "./",
+      "description": "A senior product designer in Claude Code: discovery → flows → wireframes → design system → every state → anti AI-look → accessibility + Arabic/RTL → Nielsen critique → handoff to code or Figma.",
+      "version": "0.1.0",
+      "author": { "name": "Ctrl + AI" },
+      "license": "MIT",
+      "category": "design"
+    }
+  ]
+}

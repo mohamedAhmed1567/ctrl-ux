@@ -1,0 +1,8 @@
+{
+  "name": "ctrl-ux",
+  "version": "0.1.0",
+  "description": "Senior product designer for Claude Code: a gated UI/UX process from discovery and user flows to wireframes, design system, all screen states, anti AI-look, accessibility, Arabic/RTL, Nielsen self-critique and handoff to code or Figma, with a Playwright checker.",
+  "author": { "name": "Ctrl + AI" },
+  "license": "MIT",
+  "keywords": ["ui", "ux", "design", "design-system", "accessibility", "rtl", "arabic", "figma", "playwright", "product-design"]
+}
