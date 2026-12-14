@@ -1,0 +1,90 @@
+{
+  "skill_name": "ctrl-ux",
+  "evals": [
+    {
+      "id": 1,
+      "name": "mal3abi-booking",
+      "prompt": "عايز أعمل تطبيق موبايل اسمه «ملعبي» (Mal3abi) لحجز ملاعب كورة خماسي في القاهرة. Design and build the UI/UX for the core flow: find a pitch near me, pick a time slot, pay, and get a booking confirmation, plus a 'my bookings' screen. I want a clickable phone-size prototype I can run locally. The users are Egyptian guys 18–35 who organize weekly games with their friends. I'm busy today, so don't wait for me: make reasonable assumptions and take it all the way to the end.",
+      "expected_output": "A runnable phone-size Arabic RTL prototype of the Mal3abi booking flow, with discovery, flow branches, wireframes, tokens (light/dark), every screen in loading/empty/error/success/offline states, accessibility and RTL done right, a Nielsen critique with before/after, and a handoff doc.",
+      "files": [],
+      "assertions": [
+        {
+          "id": "discover",
+          "text": "Discovery written: specific primary user, job-to-be-done, ≥1 user-outcome and ≥1 business success metric"
+        },
+        {
+          "id": "flow-branches",
+          "text": "User flow documents failure, back, no-data and offline branches (not only the happy path)"
+        },
+        {
+          "id": "wireframes",
+          "text": "Grayscale wireframes exist before hi-fi"
+        },
+        {
+          "id": "tokens-light-dark",
+          "text": "Design tokens defined for both light and dark themes"
+        },
+        {
+          "id": "component-states",
+          "text": "Components specified with interaction states (pressed, focus-visible, disabled, loading, error)"
+        },
+        {
+          "id": "all-states",
+          "text": "Every screen has loading, empty, error, success and offline states (or a stated reason)"
+        },
+        {
+          "id": "rtl-root",
+          "text": "<html> has dir=\"rtl\" and an Arabic lang"
+        },
+        {
+          "id": "contrast-light",
+          "text": "0 text contrast failures (WCAG AA) in light theme"
+        },
+        {
+          "id": "contrast-dark",
+          "text": "A dark theme exists and has 0 text contrast failures"
+        },
+        {
+          "id": "targets",
+          "text": "0 touch targets smaller than 44×44"
+        },
+        {
+          "id": "focus",
+          "text": "Every keyboard stop shows visible focus"
+        },
+        {
+          "id": "arabic-type",
+          "text": "Arabic text: real Arabic web font, letter-spacing 0, no italic, body line-height ≥ 1.5"
+        },
+        {
+          "id": "bidi",
+          "text": "Phone/card inputs are LTR, digit system is consistent, mixed-direction runs isolated"
+        },
+        {
+          "id": "dialect-copy",
+          "text": "Copy is Egyptian colloquial and action-named (e.g. «ادفع ٨٥٠ ج.م» not «تأكيد»)"
+        },
+        {
+          "id": "realistic-data",
+          "text": "Realistic Cairo data: real neighborhoods, EGP prices, one long Arabic pitch name, a missing optional field"
+        },
+        {
+          "id": "no-ai-tells",
+          "text": "Checker finds 0 AI-look tells (purple gradients, gradient text, emoji icons, tracked caps, transition: all)"
+        },
+        {
+          "id": "nielsen",
+          "text": "Self-critique scores all 10 Nielsen heuristics before and after, and fixes the top issues"
+        },
+        {
+          "id": "handoff",
+          "text": "Handoff doc with tokens, components and analytics events mapped to success metrics"
+        },
+        {
+          "id": "builds",
+          "text": "Project installs and `npm run build` passes"
+        }
+      ]
+    }
+  ]
+}
